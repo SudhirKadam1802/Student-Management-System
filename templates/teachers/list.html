@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+
+<div class="card-body">
+
+<h2>
+
+Teachers
+
+<a
+href="/teachers/add/"
+class="btn btn-primary float-end">
+
+Add
+
+</a>
+
+</h2>
+
+<table class="table">
+
+<tr>
+
+<th>Name</th>
+
+<th>Phone</th>
+
+<th>qualification</th>
+
+<th></th>
+
+</tr>
+
+{% for t in teachers %}
+
+<tr>
+
+<td>
+
+{{t.user}}
+
+</td>
+
+<td>
+
+{{t.phone}}
+
+</td>
+
+<td>
+
+{{t.qualification}}
+
+</td>
+
+<td>
+
+<a
+href="/teachers/edit/{{t.id}}/"
+class="btn btn-warning">
+
+Edit
+
+</a>
+
+<a
+href="/teachers/delete/{{t.id}}/"
+class="btn btn-danger">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}

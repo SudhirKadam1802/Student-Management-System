@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="row mt-4">
+    <div class="col-md-8 mx-auto">
+        <div class="card shadow">
+            <div class="card-body">
+                <h1 class="card-title">Welcome, {{ user.username }}! 👋</h1>
+                <p class="card-text lead">You are logged in as an <strong>Administrator</strong></p>
+                <hr>
+                <p class="text-muted">Use the navigation menu above to manage the system.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

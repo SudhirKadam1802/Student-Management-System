@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="card">
+
+<div class="card-body">
+
+<h2>
+
+Subjects
+
+<a
+href="/subjects/add/"
+class="btn btn-primary float-end">
+
+Add
+
+</a>
+
+</h2>
+
+<table class="table">
+
+<tr>
+
+<th>Name</th>
+
+<th>Teacher</th>
+
+<th>Class</th>
+
+<th></th>
+
+</tr>
+
+{% for s in subjects %}
+
+<tr>
+
+<td>{{s.name}}</td>
+
+<td>{{s.teacher}}</td>
+
+<td>{{s.classroom}}</td>
+
+<td>
+
+<a
+href="/subjects/edit/{{s.id}}/"
+class="btn btn-warning">
+
+Edit
+
+</a>
+
+<a
+href="/subjects/delete/{{s.id}}/"
+class="btn btn-danger">
+
+Delete
+
+</a>
+
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</div>
+
+</div>
+
+{% endblock %}
